@@ -1,0 +1,30 @@
+Marco Dellarosa
+DevOps Engineer
+marco.d@example.com | https://marco-dellarosa.example.com
+
+About me
+I keep small teams shipping by making their builds fast and their alerts quiet. I have run
+production systems on AWS for six years and like writing the boring documentation.
+
+Work experience
+
+DevOps Engineer @ Tidewater Labs                    April 2020 - Present
+* Moved 14 services from virtual machines to Kubernetes, which cut the monthly hosting bill by
+a third and removed most night-time pages
+* Wrote Terraform modules that let developers create their own test environments without waiting
+for the platform team
+
+Systems Administrator @ Corvid Hosting              2017 - 2020
+* Looked after 200 Linux servers for small business customers and kept them patched every month
+
+Education
+MSc Distributed Systems, Lakemont University, 2017
+BSc Mathematics, Lakemont University, 2015
+
+Skills
+Cloud: AWS, Terraform, Kubernetes, Docker
+Monitoring: Prometheus, Grafana
+Languages: Go, Bash
+
+Interests
+Fell running, sourdough

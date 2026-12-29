@@ -1,0 +1,41 @@
+{
+  "name": "Ines Falkenrath",
+  "contacts": [
+    "Denver, CO",
+    "ines.falkenrath@example.com",
+    "303.555.0188"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Senior Project Manager",
+      "organization": "Brightwater Systems",
+      "dates": "2019 – present",
+      "bullets": 3
+    },
+    {
+      "role": "Project Coordinator",
+      "organization": "Brightwater Systems",
+      "dates": "2016 – 2019",
+      "bullets": 2
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Business Administration",
+      "subtitle": "Front Range University",
+      "dates": "2015"
+    }
+  ],
+  "skills": [
+    "Agile",
+    "Scrum",
+    "Risk management",
+    "Budgeting",
+    "Jira",
+    "Stakeholder management"
+  ],
+  "certifications": 2,
+  "projects": [],
+  "achievements": 0
+}

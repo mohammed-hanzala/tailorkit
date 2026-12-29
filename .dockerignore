@@ -1,0 +1,14 @@
+# Ignore everything, then list what the app needs. Real resumes, databases and .env files can't slip in this way.
+*
+
+!package.json
+!pnpm-lock.yaml
+!next.config.ts
+!tsconfig.json
+!drizzle
+!public
+!samples
+!scripts
+!src
+
+**/.env*

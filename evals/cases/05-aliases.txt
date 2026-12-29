@@ -1,0 +1,16 @@
+profile: maya
+
+=== JOB ===
+Platform Engineer (Graduate) | Oskerry Labs
+
+Must have: Golang, Postgres, K8s, CI/CD.
+Good to have: JS, GCP, Redis.
+
+=== EXPECTED ===
+matched | required | Go; Golang | Golang
+matched | required | PostgreSQL; Postgres | Postgres
+missing | required | Kubernetes; K8s | K8s
+matched | required | CI/CD | CI/CD
+likely | preferred | JavaScript; JS | JS
+missing | preferred | Google Cloud; GCP | GCP
+matched | preferred | Redis | Redis

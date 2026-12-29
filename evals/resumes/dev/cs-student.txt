@@ -1,0 +1,28 @@
+Lena Okoro-Vance
+lena.ov@example.com • 202-555-0162 • github.com/lena-ov-demo
+
+Education
+Hollis Institute of Technology — B.S. in Computer Science (Expected May 2026)
+GPA: 3.8/4.0
+Relevant coursework: Databases, Compilers, Networks
+
+Projects
+Trailmark (Python, FastAPI, PostgreSQL)
+• Built an API that serves hiking routes to 300 weekly users
+• Wrote integration tests for every endpoint
+Quizlet Clone | React, Firebase
+• Added spaced repetition so cards come back at the right time
+
+Experience
+Teaching Assistant — Hollis Institute of Technology
+Sep 2024 – Present
+• Run a weekly lab for 25 first-year students
+
+Technical Skills
+Languages: Python, Java, C++
+Frameworks: FastAPI, React
+Databases: PostgreSQL, Firebase
+
+Awards
+Dean's List, 2023 and 2024
+Winner, Hollis Hack Night 2024

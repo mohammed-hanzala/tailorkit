@@ -1,0 +1,38 @@
+profile: owen
+
+=== JOB ===
+Marketing Analyst
+Location: Hybrid, two days a week in the office
+
+Who we are
+Cloverhythe Media publishes nine magazines about gardening, food and the outdoors. We were founded in 1987 and now reach two million readers. Our engineers use Scala, Kubernetes and Terraform to run the systems behind our websites, and our editors use a tool we built ourselves.
+
+What you will do
+You will measure how our campaigns perform, report results to editors, and answer questions from the advertising team. You will work closely with a senior analyst who will support you while you settle in.
+
+What we are looking for
+- Experience with Google Analytics
+- Confidence building dashboards for people who are not analysts
+- SQL for pulling your own data
+- An understanding of A/B testing
+- A degree in a subject involving numbers, such as economics or mathematics
+
+What would make you stand out
+- Knowledge of search engine optimisation (SEO)
+- Experience with Python
+
+What we offer
+Private health cover, 28 days of leave, a pension with matched contributions and free magazines. We use Excel to track leave, and yes, we know.
+
+Our commitment
+We welcome applicants from every background. If you need adjustments during the process, tell us. We do not sponsor visas for this role. Recruitment agencies, please do not contact us.
+
+=== EXPECTED ===
+missing | required | Google Analytics | Google Analytics
+likely | required | Dashboards; Building dashboards; Dashboard building; Dashboard design; Dashboard development; Data visualisation | building dashboards for people who are not analysts
+matched | required | SQL | SQL for pulling your own data
+matched | required | A/B testing | A/B testing
+likely | required | Degree; Degree in a numerate subject; Degree in economics or mathematics; Numerate degree; Economics; Mathematics; Quantitative degree | A degree in a subject involving numbers, such as economics or mathematics
+missing | preferred | SEO; Search engine optimisation; Search engine optimization; Search engine optimisation (SEO) | search engine optimisation (SEO)
+matched | preferred | Python | Python
+ignore | any | Right to work; Work authorisation; Visa; Work authorization | We do not sponsor visas for this role

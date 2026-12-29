@@ -1,0 +1,2 @@
+ALTER TABLE "applications" ADD COLUMN "kind" text DEFAULT 'job' NOT NULL;--> statement-breakpoint
+CREATE UNIQUE INDEX "applications_one_general_per_user" ON "applications" USING btree ("user_id") WHERE "applications"."kind" = 'general';

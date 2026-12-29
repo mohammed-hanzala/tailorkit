@@ -1,0 +1,23 @@
+profile: owen
+
+=== JOB ===
+Staff Nurse - Larchfield Ward (Night Shifts)
+
+Essential criteria
+- Registered nurse with a current NMC PIN
+- Experience of caring for older people
+- Competent in venepuncture and cannulation
+- Able to work nights and weekends
+
+Desirable criteria
+- Experience of mentoring students
+- Knowledge of electronic patient records
+
+=== EXPECTED ===
+missing | required | Registered nurse; NMC PIN; NMC registration | Registered nurse with a current NMC PIN
+missing | required | Caring for older people; Elderly care; Care of older people | caring for older people
+missing | required | Venepuncture | venepuncture
+missing | required | Cannulation | cannulation
+missing | required | Night shifts; Nights and weekends; Work nights and weekends; Shift work | work nights and weekends
+likely | preferred | Mentoring; Mentoring students | mentoring students
+missing | preferred | Electronic patient records | electronic patient records

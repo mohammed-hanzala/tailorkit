@@ -1,0 +1,19 @@
+Priya Castellan
+priya.castellan@example.com | +44 20 7946 0101 | linkedin.com/in/priya-castellan-demo | Leeds, UK
+
+SUMMARY
+Front-end developer with four years of experience building accessible web apps.
+
+EXPERIENCE
+Front-End Developer, Lantern Studio	Mar 2021 – Present
+• Rebuilt the booking form in React, cutting drop-offs by 18%.
+• Introduced visual regression tests with Playwright.
+Junior Web Developer, Moss & Pine Ltd	Jun 2019 – Feb 2021
+• Maintained WordPress sites for 12 clients.
+
+EDUCATION
+BSc Computer Science, University of Eastmere	2016 – 2019
+
+SKILLS
+Languages: JavaScript, TypeScript, HTML, CSS
+Tools: Git, Figma, Playwright

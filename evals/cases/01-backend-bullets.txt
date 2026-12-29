@@ -1,0 +1,26 @@
+profile: maya
+
+=== JOB ===
+Junior Backend Engineer
+Larkspur Freight Software
+
+We make route planning tools for small delivery companies.
+
+Requirements:
+- Solid knowledge of PostgreSQL
+- Experience with Docker and Kubernetes
+- 2+ years of professional Go
+- Good written communication
+
+Nice to have:
+- Terraform
+- Kafka
+
+=== EXPECTED ===
+matched | required | PostgreSQL | Solid knowledge of PostgreSQL
+matched | required | Docker | Docker
+missing | required | Kubernetes | Kubernetes
+likely | required | Go | 2+ years of professional Go
+missing | required | Written communication; Communication; Good written communication | Good written communication
+matched | preferred | Terraform | Terraform
+missing | preferred | Kafka | Kafka

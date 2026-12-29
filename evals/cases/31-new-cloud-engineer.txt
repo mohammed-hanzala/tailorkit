@@ -1,0 +1,27 @@
+profile: maya
+
+=== JOB ===
+Cloud Engineer (AWS)
+
+Role overview:
+As a Cloud Engineer you will design, deploy and maintain infrastructure for our clients.
+
+Requirements:
+• Minimum 3 years of hands-on AWS experience (EC2, S3, IAM, VPC)
+• Terraform or CloudFormation
+• Strong scripting skills (Python/Bash)
+• Containers: Docker, ECS or EKS
+• AWS Certified Solutions Architect certification preferred
+• Excellent troubleshooting skills
+
+=== EXPECTED ===
+likely | required | AWS | Minimum 3 years of hands-on AWS experience
+ignore | any | EC2 | EC2
+ignore | any | S3; Amazon S3 | S3
+ignore | any | IAM | IAM
+ignore | any | VPC | VPC
+matched | required | Terraform; CloudFormation; Terraform or CloudFormation | Terraform or CloudFormation
+matched | required | Python; Bash; Scripting; Python or Bash | Python/Bash
+matched | required | Docker; ECS; EKS; Containers; Docker or ECS or EKS | Docker, ECS or EKS
+missing | preferred | AWS Certified Solutions Architect; AWS certification; AWS Certified Solutions Architect certification | AWS Certified Solutions Architect certification
+missing | required | Troubleshooting; Troubleshooting skills | troubleshooting skills

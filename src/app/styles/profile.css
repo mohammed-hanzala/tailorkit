@@ -1,0 +1,303 @@
+/* The master profile and importing a resume. */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+.profile-nav {
+  position: sticky;
+  top: calc(var(--header-height) + 1rem);
+  display: grid;
+  gap: 0.125rem;
+  margin-left: -0.75rem;
+}
+
+.profile-nav a {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 550;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.profile-nav a:hover {
+  background: var(--subtle);
+  color: var(--text);
+}
+
+/* Where to begin in an empty profile */
+.first-steps {
+  margin-bottom: 1.5rem;
+}
+
+.first-steps .hint {
+  margin: 0.25rem 0 0.875rem;
+}
+
+.first-steps ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.first-steps a {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.first-steps a:hover {
+  text-decoration: underline;
+}
+
+.step-marker.done {
+  border-color: transparent;
+  background: var(--matched-soft);
+  color: var(--matched);
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1.25rem;
+}
+
+legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+legend + * {
+  clear: both;
+}
+
+fieldset h3 {
+  margin-bottom: 0.625rem;
+}
+
+.entry {
+  margin-bottom: 1.25rem;
+  padding: 1.125rem 1.125rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* Two columns at most */
+.entry-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(14rem, 40%)), 1fr));
+  gap: 0 1rem;
+}
+
+.bullets {
+  grid-column: 1 / -1;
+}
+
+.entry-actions {
+  display: flex;
+  gap: 0.25rem;
+  margin-left: -0.625rem;
+}
+
+.entry-actions .button {
+  padding-inline: 0.625rem;
+}
+
+/* Short entries sit in a plain list, without a box each. Their buttons are beside the fields. */
+.compact .entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 0.75rem;
+  margin-bottom: 0.875rem;
+  padding: 0;
+  border: 0;
+}
+
+.compact .entry-fields {
+  row-gap: 0.75rem;
+}
+
+.compact .entry-actions {
+  gap: 0;
+  margin: 1.75rem 0 0;
+}
+
+.compact .entry-actions .button {
+  width: 2.25rem;
+  padding: 0;
+}
+
+.compact .field {
+  margin: 0;
+}
+
+/* Keep a focused field from hiding behind the save bar. */
+.editor :is(input, textarea, button) {
+  scroll-margin-bottom: 7rem;
+}
+
+/* Import */
+.import-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.import-choices .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.import-choices .button {
+  align-self: flex-start;
+}
+
+.import-choices input[type="file"] {
+  flex: 1;
+}
+
+/* Browsers accept files dropped on the input, so the input itself is the drop area. */
+input[type="file"] {
+  padding: 2rem 1.25rem;
+  border: 1.5px dashed var(--border-strong);
+  background: var(--background);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+::file-selector-button {
+  margin-right: 0.875rem;
+  padding: 0.4375rem 0.875rem;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.import-review {
+  margin-inline: calc(50% - min(44rem, 50vw - 1.5rem));
+}
+
+.import-intro {
+  margin-bottom: 1.5rem;
+}
+
+.import-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1.5rem;
+}
+
+.source {
+  position: sticky;
+  top: calc(var(--header-height) + 1rem);
+  align-self: start;
+}
+
+.source > p {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.source-text {
+  max-height: calc(100vh - 16rem);
+  padding: 1rem 1.25rem;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-large);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.source-text p {
+  min-height: 0.75rem;
+  margin: 0;
+}
+
+.source-text mark {
+  background: #fdeec2;
+  color: inherit;
+  text-decoration: underline dotted;
+}
+
+@media (max-width: 56rem) {
+  .profile-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  /* One row that scrolls sideways */
+  .profile-nav {
+    position: static;
+    display: flex;
+    margin: 0 -1rem;
+    padding: 0.25rem 1rem;
+    overflow-x: auto;
+  }
+
+  .profile-nav a {
+    align-items: center;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .import-choices {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .import-review {
+    margin-inline: 0;
+  }
+
+  .import-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .source {
+    position: static;
+  }
+
+  .source-text {
+    max-height: 40vh;
+  }
+}
+
+@media (max-width: 40rem) {
+  .compact .entry-actions {
+    flex-direction: column;
+  }
+
+  input[type="file"] {
+    padding: 1.25rem 0.875rem;
+  }
+}

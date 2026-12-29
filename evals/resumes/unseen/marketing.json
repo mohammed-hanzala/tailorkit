@@ -1,0 +1,39 @@
+{
+  "name": "Dominic Ferreira-Hale",
+  "contacts": [
+    "dominic.fh@example.com",
+    "+1 202 555 0175",
+    "www.dominic-fh.example.com"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Marketing Manager",
+      "organization": "Juniper & Rye",
+      "dates": "Jan 2022 - Present",
+      "bullets": 2
+    },
+    {
+      "role": "Content Specialist",
+      "organization": "Pinecrest Media",
+      "dates": "May 2018 - Dec 2021",
+      "bullets": 2
+    }
+  ],
+  "education": [
+    {
+      "title": "BA Journalism",
+      "subtitle": "Wabash Lake College",
+      "dates": "2014 - 2018"
+    }
+  ],
+  "skills": [
+    "HubSpot",
+    "Google Analytics",
+    "Canva",
+    "Mailchimp"
+  ],
+  "achievements": 2,
+  "projects": [],
+  "certifications": 0
+}

@@ -1,0 +1,894 @@
+/* Getting started, the list of applications and the steps of each. */
+.choices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Two cards stay as wide as three would be. */
+.choices-grid:has(> :nth-child(2):last-child) {
+  max-width: 48rem;
+}
+
+.choice-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.choice-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-raised);
+}
+
+.choice-card p {
+  margin: 0.375rem 0 1.25rem;
+  color: var(--muted);
+}
+
+.choice-card > .icon {
+  margin-top: auto;
+  color: var(--accent);
+}
+
+.choice-card :is(a, button) {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* The link or button covers the whole card. */
+.choice-card :is(a, button)::after {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-large);
+  content: "";
+}
+
+.choice-card :is(a, button):focus-visible {
+  outline: none;
+}
+
+.choice-card:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.application-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.application-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 13rem) auto;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  padding: 1rem 0.75rem 1rem 1.5rem;
+}
+
+.application-row + .application-row {
+  border-top: 1px solid var(--border);
+}
+
+.application-row:first-child {
+  border-radius: var(--radius-large) var(--radius-large) 0 0;
+}
+
+.application-row:last-child {
+  border-radius: 0 0 var(--radius-large) var(--radius-large);
+}
+
+.application-row:only-child {
+  border-radius: var(--radius-large);
+}
+
+.application-row:hover {
+  background: var(--background);
+}
+
+.application-row :is(h2, p) {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.application-row h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The link covers the whole row. Buttons sit above it. */
+.application-row h2 a::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+}
+
+.application-row h2 a:focus-visible {
+  outline: none;
+}
+
+.application-row:has(h2 a:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.application-row > :is(button, .delete-confirmation) {
+  position: relative;
+  z-index: 1;
+}
+
+.application-row > .delete-confirmation {
+  grid-column: 1 / -1;
+}
+
+.application-match .hint {
+  display: block;
+  margin-top: 0.375rem;
+}
+
+.application-state {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+/* The general resume is pinned above the applications, marked with tape. */
+.general-resume {
+  margin-bottom: 1rem;
+  box-shadow: inset 0.25rem 0 var(--tape), var(--shadow);
+}
+
+.general-offer {
+  margin: -0.75rem 0 1rem;
+}
+
+/* A new application: the advert, with its details beside it */
+.new-application {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17rem;
+  gap: 0 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.new-application > .field {
+  margin: 0;
+}
+
+.new-application .button {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+/* Heading and stepper */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--text);
+}
+
+/* The title and the steps share a row, which leaves more room for the resume. */
+.application-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.application-heading .subtitle {
+  margin-top: 0.125rem;
+}
+
+.stepper {
+  display: grid;
+  grid-auto-columns: minmax(9.5rem, auto);
+  grid-auto-flow: column;
+  margin: 0;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-large);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  list-style: none;
+}
+
+.stepper a {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  height: 100%;
+  padding: 0.5rem 0.875rem 0.5rem 0.625rem;
+  border-radius: var(--radius);
+  color: var(--muted);
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.stepper a:hover {
+  background: var(--background);
+}
+
+.stepper a:focus-visible {
+  outline-offset: -3px;
+}
+
+.stepper a[aria-current] {
+  background: var(--accent-soft);
+}
+
+.stepper strong {
+  display: block;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.stepper .hint {
+  display: block;
+  font-size: 0.8125rem;
+}
+
+.step-marker {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 50%;
+  font-size: 0.8125rem;
+  font-weight: 650;
+}
+
+.stepper a[aria-current] .step-marker {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.stepper a:not([aria-current]) .step-marker.done {
+  border-color: transparent;
+  background: var(--matched-soft);
+  color: var(--matched);
+}
+
+/* Skills */
+.match-summary .badges {
+  margin-top: 0.875rem;
+}
+
+.match-summary .hint {
+  margin: 0.375rem 0 0;
+}
+
+.match-count {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--muted);
+}
+
+.match-count strong {
+  color: var(--text);
+  font-size: 2rem;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.matches {
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.matches > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem 0.75rem;
+  padding: 0.875rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.matches > header :is(h2, p) {
+  margin: 0;
+}
+
+.matches h2 {
+  line-height: 1;
+}
+
+details.card.matches {
+  padding: 0;
+}
+
+details.card.matches > summary {
+  margin: 0;
+  padding: 0.875rem 1.5rem;
+}
+
+.matches > summary .hint {
+  margin-left: 0.25rem;
+}
+
+details.matches[open] > summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.matches ul,
+.edit-section ul,
+.versions ul,
+.concerns {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* What was found on the left, the answer on the right, and what follows from it below */
+.matches li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 1.5rem;
+  padding: 1rem 1.5rem;
+}
+
+.matches li + li {
+  border-top: 1px solid var(--border);
+}
+
+.matches li > * {
+  grid-column: 1;
+}
+
+.matches h3 .badge {
+  margin-left: 0.375rem;
+}
+
+.answer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.matches li > .answer {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+}
+
+.matches li > :is(.listing-row, .error, .success) {
+  grid-column: 1 / -1;
+}
+
+.answer .link {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+/* The two answers look like one switch. */
+.choices {
+  display: flex;
+}
+
+.choices .button:first-child {
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
+.choices .button:last-child {
+  margin-left: -1px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.choices .button:focus-visible {
+  z-index: 1;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0.375rem 0 0;
+  font-size: 0.875rem;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.listing,
+.listing-row,
+.line-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.listing-row {
+  gap: 0.5rem 1rem;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--subtle);
+}
+
+.listing-row:empty {
+  display: none;
+}
+
+.listing label {
+  margin: 0;
+  font-weight: 400;
+}
+
+.button.choice[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.button.choice.yes[aria-pressed="true"] {
+  border-color: var(--matched);
+  background: var(--matched);
+}
+
+.add-requirement .hint {
+  margin-bottom: 0.625rem;
+}
+
+.job-description {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Editing, with the page beside it */
+.edit-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+}
+
+.page-aside .pdf-preview,
+.page-placeholder {
+  /* The shape of an A4 page, unless the window is too low for it */
+  height: min(38.5rem, 100vh - 12rem);
+}
+
+.page-placeholder {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 2rem;
+  border: 1px dashed var(--border-control);
+  border-radius: var(--radius-large);
+  color: var(--muted);
+  text-align: center;
+}
+
+.edit-section {
+  margin-bottom: 1rem;
+}
+
+.edit-section h3 {
+  margin: 1.25rem 0 0.25rem;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+}
+
+.line + .line {
+  border-top: 1px solid var(--border);
+}
+
+.line input[type="checkbox"] {
+  margin-top: 0.2rem;
+}
+
+.line p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.line-text {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.line-text p {
+  flex: 1;
+  min-width: 0;
+}
+
+.line-text .button {
+  flex-shrink: 0;
+  margin: -0.25rem -0.5rem 0 0;
+}
+
+.line-actions {
+  column-gap: 0.875rem;
+}
+
+.line-actions:empty {
+  display: none;
+}
+
+.relevant {
+  color: var(--matched);
+  font-size: 0.8125rem;
+}
+
+.hidden-line p {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.draft textarea {
+  margin-bottom: 0.5rem;
+}
+
+.suggestion {
+  margin-top: 0.75rem;
+  padding: 0.875rem 1rem;
+  border: 1px solid #d5e0fa;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.suggestion h4 {
+  margin-bottom: 0.25rem;
+  color: var(--accent-hover);
+  font-size: 0.8125rem;
+}
+
+.suggestion .diff {
+  margin-bottom: 0.625rem;
+}
+
+.diff :is(ins, del) {
+  padding: 0 0.125rem;
+  border-radius: 0.1875rem;
+}
+
+.diff ins {
+  background: #cfeedb;
+  color: #0f4a28;
+  text-decoration-thickness: 1.5px;
+}
+
+.diff del {
+  background: #fbe0dd;
+  color: #7c1f19;
+}
+
+.concerns {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.875rem;
+}
+
+.concerns .confirm {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.concerns .note {
+  color: var(--muted);
+}
+
+/* Preview: settings beside the page */
+.preview-layout {
+  display: grid;
+  grid-template-areas: "controls page" "details page";
+  grid-template-columns: 20rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 1rem 1.5rem;
+}
+
+.preview-controls {
+  grid-area: controls;
+}
+
+.preview-download {
+  display: grid;
+  gap: 0.875rem;
+  margin-bottom: 1rem;
+  padding: 1.125rem;
+}
+
+.preview-download p {
+  margin-bottom: 0;
+}
+
+.preview-download .line-actions {
+  margin-top: 0.75rem;
+}
+
+.preview-download .button {
+  width: 100%;
+}
+
+.pdf-preview {
+  width: 100%;
+  height: max(32rem, 100vh - 13rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-large);
+  background: var(--subtle);
+  box-shadow: var(--shadow);
+}
+
+.preview-layout > .pdf-preview {
+  grid-area: page;
+}
+
+.preview-details {
+  grid-area: details;
+  min-width: 0;
+}
+
+.preview-details .card,
+.template-picker {
+  padding: 1.125rem;
+}
+
+.preview-details .card + .card {
+  margin-top: 1rem;
+}
+
+.template-picker {
+  margin: 0;
+}
+
+.template-choices {
+  display: grid;
+  gap: 0.625rem;
+}
+
+.template-choice {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0.875rem;
+  margin: 0;
+  padding: 0.625rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.template-choice:hover {
+  border-color: var(--border-strong);
+}
+
+.template-choice:has(:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.template-choice:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.template-choice input {
+  position: absolute;
+  top: 0.625rem;
+  right: 0.625rem;
+}
+
+.template-choice img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+}
+
+.template-choice strong {
+  display: block;
+  padding-right: 1.5rem;
+}
+
+.template-choice .hint {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.versions .hint {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.versions li {
+  padding: 0.625rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.version-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.875rem;
+  font-size: 0.875rem;
+}
+
+.version-actions a {
+  text-decoration: none;
+}
+
+.version-actions a:hover {
+  text-decoration: underline;
+}
+
+.version-actions .button.ghost {
+  padding-inline: 0.375rem;
+}
+
+.changes {
+  margin: 0.5rem 0 0;
+  padding-left: 1.125rem;
+  font-size: 0.875rem;
+}
+
+/* The page needs room to be readable, so narrower screens leave it to the Preview step. */
+@media (max-width: 68rem) {
+  .edit-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-aside {
+    display: none;
+  }
+
+  .application-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stepper {
+    grid-auto-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 56rem) {
+  .application-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 14rem);
+    padding-right: 1.5rem;
+  }
+
+  .application-row > button {
+    justify-self: end;
+    margin-right: -0.75rem;
+  }
+
+  .new-application {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .preview-layout {
+    grid-template-areas: "controls" "page" "details";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .preview-layout > .pdf-preview {
+    height: 80vh;
+  }
+
+  .template-choices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .template-choice {
+    display: block;
+  }
+
+  .template-choice input {
+    background: var(--surface);
+  }
+
+  .template-choice strong {
+    margin-top: 0.5rem;
+    padding: 0;
+  }
+}
+
+@media (max-width: 40rem) {
+  .application-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 1rem 1.125rem;
+  }
+
+  .application-row > :is(.application-name, .application-match) {
+    grid-column: 1 / -1;
+  }
+
+  .stepper a {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.5rem 0.25rem;
+    text-align: center;
+  }
+
+  .stepper .hint {
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+
+  .template-choice .hint {
+    display: none;
+  }
+
+  .matches > header,
+  details.card.matches > summary {
+    padding-inline: 1.125rem;
+  }
+
+  .matches li {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem 1.125rem;
+  }
+
+  .matches li > .answer {
+    flex-flow: row wrap;
+    grid-row: auto;
+    grid-column: 1;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.75rem;
+  }
+
+  dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  dd {
+    margin-bottom: 0.375rem;
+  }
+
+  /* The pencil says enough where space is short, and the button keeps its label. */
+  .line-text .button {
+    gap: 0;
+    font-size: 0;
+  }
+
+  .line-text .button .icon {
+    font-size: 0.9375rem;
+  }
+}

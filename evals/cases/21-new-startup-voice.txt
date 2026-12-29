@@ -1,0 +1,23 @@
+profile: maya
+
+=== JOB ===
+Founding engineer @ Pebblewick
+
+hey! we're three people making invoicing less miserable for freelancers. we ship every day and argue about fonts.
+
+you'll probably get on well here if you:
+- have shipped something real with Next.js or Remix
+- aren't scared of SQL
+- have opinions about testing
+- can talk to customers without a script
+
+we'd love it if you've also played with Stripe or Plaid.
+
+£45-55k, remote in the UK.
+
+=== EXPECTED ===
+missing | required | Next.js; Remix; Next.js or Remix | shipped something real with Next.js or Remix
+matched | required | SQL | SQL
+ignore | any | Testing; Automated testing; Opinions about testing | have opinions about testing
+missing | required | Customer communication; Talking to customers; Talk to customers; Communication; Customer service | talk to customers without a script
+missing | preferred | Stripe; Plaid; Stripe or Plaid | Stripe or Plaid

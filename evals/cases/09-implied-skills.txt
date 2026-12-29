@@ -1,0 +1,24 @@
+profile: maya
+
+=== JOB ===
+Full Stack Developer (Junior), Nettlefield Health
+
+Essential
+- JavaScript
+- Node.js
+- Relational databases
+- Building REST APIs
+- Automated testing
+
+Desirable
+- Serverless functions
+- Mobile development with Flutter
+
+=== EXPECTED ===
+likely | required | JavaScript | JavaScript
+likely | required | Node.js | Node.js
+likely | required | Relational databases; Relational database; RDBMS | Relational databases
+likely | required | REST APIs; REST; REST API; Building REST APIs | REST APIs
+likely | required | Automated testing; Test automation; Testing | Automated testing
+likely | preferred | Serverless; Serverless functions | Serverless functions
+missing | preferred | Flutter; Mobile development; Mobile development with Flutter | Mobile development with Flutter

@@ -1,0 +1,26 @@
+Yusuf Brandvold
+Oslo, Norway · yusuf.brandvold@example.com · github.com/ybrandvold-demo
+
+Experience
+
+Fjordline Payments
+Staff Engineer · 2023 – Present
+• Own the ledger service, which handles 2 million transactions a day
+• Set the technical direction for five teams
+Senior Engineer · 2020 – 2023
+• Led the split of a monolith into eight Go services
+• Halved the time of the nightly settlement job
+
+Kestrel Maps
+Software Engineer · 2016 – 2020
+• Built map tile caching in Redis
+
+Open Source
+pgqueue-demo – A small job queue on top of PostgreSQL
+• 1,200 stars, used by three companies
+
+Education
+M.Sc. Informatics – Nordhavn University, 2016
+
+Skills
+Go, PostgreSQL, Redis, Kafka, Kubernetes, gRPC

@@ -1,0 +1,43 @@
+{
+  "name": "Priya Castellan",
+  "contacts": [
+    "priya.castellan@example.com",
+    "+44 20 7946 0101",
+    "linkedin.com/in/priya-castellan-demo",
+    "Leeds, UK"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Front-End Developer",
+      "organization": "Lantern Studio",
+      "dates": "Mar 2021 – Present",
+      "bullets": 2
+    },
+    {
+      "role": "Junior Web Developer",
+      "organization": "Moss & Pine Ltd",
+      "dates": "Jun 2019 – Feb 2021",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "BSc Computer Science",
+      "subtitle": "University of Eastmere",
+      "dates": "2016 – 2019"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "Git",
+    "Figma",
+    "Playwright"
+  ],
+  "projects": [],
+  "certifications": 0,
+  "achievements": 0
+}

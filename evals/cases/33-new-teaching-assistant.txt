@@ -1,0 +1,21 @@
+profile: owen
+
+=== JOB ===
+Teaching Assistant, Maths (Part time)
+Oakhanger Demo Academy
+
+We are seeking an enthusiastic assistant to support pupils aged 11 to 16.
+
+Person specification
+Essential: GCSE Maths at grade 6 or above; experience supporting young people; patience and good humour.
+Desirable: a degree in a numerate subject; ability to speak Polish or Spanish.
+
+An enhanced DBS check is required for this post.
+
+=== EXPECTED ===
+missing | required | GCSE Maths; GCSE; Maths | GCSE Maths at grade 6 or above
+missing | required | Supporting young people; Working with young people; Youth work | experience supporting young people
+ignore | any | Patience; Good humour; Patience and good humour | patience and good humour
+likely | preferred | Degree; Numerate degree; Degree in a numerate subject | a degree in a numerate subject
+matched | preferred | Spanish; Polish; Polish or Spanish | Polish or Spanish
+missing | required | DBS check; Enhanced DBS check | enhanced DBS check

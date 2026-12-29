@@ -1,0 +1,14 @@
+profile: owen
+
+=== JOB ===
+Head of Data at Ravensholt Logistics
+
+Requirements: 10+ years in data roles; experience managing a team of at least five analysts; deep knowledge of statistics; a track record of setting data strategy. An MBA is a plus. Fluent German is required.
+
+=== EXPECTED ===
+likely | required | Data; Data roles; Data experience; Experience in data roles; Data analysis | 10+ years in data roles
+missing | required | Team management; People management; Managing a team; Managing analysts; Management | managing a team of at least five analysts
+matched | required | Statistics | deep knowledge of statistics
+missing | required | Data strategy; Setting data strategy | setting data strategy
+missing | preferred | MBA | MBA
+missing | required | German; Fluent German | Fluent German

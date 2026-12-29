@@ -1,0 +1,1 @@
+ALTER TABLE "applications" ADD COLUMN "tailoring" jsonb DEFAULT '{}'::jsonb NOT NULL;

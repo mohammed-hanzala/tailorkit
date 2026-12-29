@@ -1,0 +1,45 @@
+{
+  "name": "Lena Okoro-Vance",
+  "contacts": [
+    "lena.ov@example.com",
+    "202-555-0162",
+    "github.com/lena-ov-demo"
+  ],
+  "experience": [
+    {
+      "role": "Teaching Assistant",
+      "organization": "Hollis Institute of Technology",
+      "dates": "Sep 2024 – Present",
+      "bullets": 1
+    }
+  ],
+  "projects": [
+    {
+      "name": "Trailmark",
+      "bullets": 2
+    },
+    {
+      "name": "Quizlet Clone",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "B.S. in Computer Science",
+      "subtitle": "Hollis Institute of Technology",
+      "dates": "Expected May 2026"
+    }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "C++",
+    "FastAPI",
+    "React",
+    "PostgreSQL",
+    "Firebase"
+  ],
+  "achievements": 2,
+  "certifications": 0,
+  "hasSummary": false
+}

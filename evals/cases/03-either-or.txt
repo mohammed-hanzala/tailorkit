@@ -1,0 +1,23 @@
+profile: maya
+
+=== JOB ===
+Software Engineer, Payments Platform
+Company: Ferncastle Pay
+
+What you bring
+* Strong skills in Java, Kotlin or Go
+* Experience with a cloud provider (AWS, GCP or Azure)
+* Working knowledge of MySQL or PostgreSQL
+* Familiarity with RabbitMQ or Kafka
+* Unit testing as a daily habit
+
+Bonus points
+* Rust or C++
+
+=== EXPECTED ===
+matched | required | Go; Java; Kotlin; Java, Kotlin or Go | Java, Kotlin or Go
+likely | required | AWS; GCP; Azure; Cloud provider; Cloud platform; Cloud | cloud provider (AWS, GCP or Azure)
+matched | required | PostgreSQL; MySQL; MySQL or PostgreSQL | MySQL or PostgreSQL
+missing | required | Kafka; RabbitMQ; RabbitMQ or Kafka | RabbitMQ or Kafka
+matched | required | Unit testing | Unit testing as a daily habit
+missing | preferred | Rust; C++; Rust or C++ | Rust or C++

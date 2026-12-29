@@ -1,0 +1,19 @@
+profile: maya
+
+=== JOB ===
+QA Engineer
+Sandpiper Ticketing
+
+Who we're after
+Someone who enjoys breaking things and writing down exactly how. You've written automated tests before, in Playwright, Cypress or something like them, and you can read TypeScript without help. You keep calm when a release goes wrong.
+
+Useful extras
+Load testing with k6. Some SQL. An ISTQB certificate.
+
+=== EXPECTED ===
+likely | required | Automated testing; Playwright; Cypress; Playwright or Cypress; Automated tests | automated tests before, in Playwright, Cypress
+matched | required | TypeScript | TypeScript
+ignore | any | Staying calm; Calm under pressure | keep calm when a release goes wrong
+missing | preferred | Load testing; k6; Load testing with k6 | Load testing with k6
+matched | preferred | SQL | Some SQL
+missing | preferred | ISTQB; ISTQB certificate | ISTQB certificate

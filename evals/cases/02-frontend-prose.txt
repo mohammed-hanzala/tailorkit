@@ -1,0 +1,16 @@
+profile: maya
+
+=== JOB ===
+Frontend Developer at Quillmark Studio
+
+You'll join a team of four building online exhibitions for museums. Day to day you will write components in React, so we need someone confident with it, along with HTML and CSS. We also expect you to know TypeScript. Our design team works in Figma and experience using it would be a plus, as would any background in web accessibility.
+
+We offer 26 days of holiday and a yearly training budget.
+
+=== EXPECTED ===
+missing | required | React | React
+matched | required | HTML | HTML and CSS
+matched | required | CSS | HTML and CSS
+matched | required | TypeScript | TypeScript
+missing | preferred | Figma | Figma
+likely | preferred | Web accessibility; Accessibility | web accessibility

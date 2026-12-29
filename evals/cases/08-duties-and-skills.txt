@@ -1,0 +1,21 @@
+profile: maya
+
+=== JOB ===
+Junior DevOps Engineer
+Saltmarsh Broadcasting
+
+Your responsibilities
+You will look after our build pipelines, join a rota for out-of-hours support, and help product teams release safely.
+
+Your profile
+You have written infrastructure as code, ideally with Terraform. You are at home on the Linux command line. You understand networking basics such as DNS and TLS. You have set up monitoring with Prometheus or Grafana. You can script in Python or Bash.
+
+=== EXPECTED ===
+likely | required | Infrastructure as code; IaC | infrastructure as code
+matched | preferred | Terraform | ideally with Terraform
+missing | required | Linux; Linux command line | Linux command line
+matched | required | Networking; Networking basics | networking basics
+ignore | any | DNS | DNS
+ignore | any | TLS | TLS
+missing | required | Prometheus; Grafana; Monitoring; Prometheus or Grafana | monitoring with Prometheus or Grafana
+matched | required | Python; Bash; Scripting; Python or Bash | script in Python or Bash

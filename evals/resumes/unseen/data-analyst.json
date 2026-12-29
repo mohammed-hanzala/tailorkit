@@ -1,0 +1,52 @@
+{
+  "name": "KIRAN SOLBERG-DATTA",
+  "contacts": [
+    "kiran.sd@example.com",
+    "202 555 0193",
+    "linkedin.com/in/kiran-sd-demo"
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "organization": "Greenlock Insurance",
+      "dates": "Oct 2021 - Present",
+      "bullets": 2
+    },
+    {
+      "role": "Business Intelligence Intern",
+      "organization": "Maple Transit Authority",
+      "dates": "Jun 2021 - Sep 2021",
+      "bullets": 1
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bus Delay Predictor",
+      "bullets": 2
+    },
+    {
+      "name": "Household Energy Tracker",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "B.A. in Statistics, Minor in Economics",
+      "subtitle": "Connecticut Lakes University",
+      "dates": "Aug 2017 - May 2021"
+    }
+  ],
+  "skills": [
+    "Python (pandas, NumPy)",
+    "SQL",
+    "R",
+    "Tableau",
+    "Power BI",
+    "Excel",
+    "dbt",
+    "Airflow"
+  ],
+  "certifications": 1,
+  "achievements": 0,
+  "hasSummary": false
+}

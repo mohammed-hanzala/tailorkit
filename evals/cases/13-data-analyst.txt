@@ -1,0 +1,25 @@
+profile: owen
+
+=== JOB ===
+Data Analyst
+Thistledown Travel
+
+Requirements
+- Strong SQL
+- Tableau or Power BI
+- Advanced Excel
+- Experience presenting findings to stakeholders
+- At least 2 years in an analytics role
+
+Nice to have
+- Looker
+- Python
+
+=== EXPECTED ===
+matched | required | SQL | Strong SQL
+matched | required | Tableau; Power BI; Tableau or Power BI | Tableau or Power BI
+matched | required | Excel; Advanced Excel | Advanced Excel
+likely | required | Presenting findings; Presentation skills; Presenting; Presenting to stakeholders; Stakeholder communication; Presenting findings to stakeholders; Presentation | presenting findings to stakeholders
+likely | required | Analytics; Analytics experience; Analytics role; Data analytics; Data analysis | At least 2 years in an analytics role
+missing | preferred | Looker | Looker
+matched | preferred | Python | Python

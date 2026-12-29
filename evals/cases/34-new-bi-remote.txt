@@ -1,0 +1,24 @@
+profile: owen
+
+=== JOB ===
+Remote | Full-time | BI Analyst II
+
+What you'll do:
+- Own the weekly revenue deck
+- Partner with finance on pricing tests
+
+What we're looking for:
+- 2+ years working with SQL in a production setting (window functions, CTEs)
+- You've built dashboards in Looker, Tableau, or Mode
+- Comfort with ambiguity
+- Python is nice, not necessary
+
+Perks: 401(k), home office stipend, Tableau conference tickets.
+
+=== EXPECTED ===
+likely | required | SQL | 2+ years working with SQL
+ignore | any | CTEs | CTEs
+ignore | any | Window functions | window functions
+matched | required | Tableau; Looker; Mode; Dashboards; Looker or Tableau or Mode | dashboards in Looker, Tableau, or Mode
+ignore | any | Ambiguity; Comfort with ambiguity | Comfort with ambiguity
+matched | preferred | Python | Python

@@ -1,0 +1,31 @@
+KIRAN SOLBERG-DATTA
+Data Analyst | kiran.sd@example.com | 202 555 0193 | linkedin.com/in/kiran-sd-demo
+
+TECHNICAL SKILLS
+Programming: Python (pandas, NumPy), SQL, R
+Visualization: Tableau, Power BI
+Other: Excel, dbt, Airflow
+
+WORK EXPERIENCE
+Data Analyst	Oct 2021 - Present
+Greenlock Insurance	Hartford, CT
+- Built a claims dashboard in Tableau used by 40 adjusters every day
+- Automated a weekly report with Python, saving six hours a week
+Business Intelligence Intern	Jun 2021 - Sep 2021
+Maple Transit Authority	Hartford, CT
+- Cleaned five years of ridership data in SQL
+
+PROJECTS
+Bus Delay Predictor
+- Trained a regression model on open transit data
+- Published the results as an interactive map
+Household Energy Tracker: Python, SQLite, Streamlit
+- Logs smart meter readings and charts daily use
+
+EDUCATION
+Connecticut Lakes University	Hartford, CT
+B.A. in Statistics, Minor in Economics	Aug 2017 - May 2021
+GPA 3.6
+
+CERTIFICATES
+Tableau Desktop Specialist (2022)

@@ -1,0 +1,39 @@
+{
+  "name": "TOBIAS WREN",
+  "contacts": [
+    "14 Harbour Row, Port Ellery",
+    "(202) 555-0117",
+    "tobias.wren@example.com"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Senior Accountant",
+      "organization": "Calder Freight Inc.",
+      "dates": "01/2020 - Present",
+      "bullets": 2
+    },
+    {
+      "role": "Accounts Assistant",
+      "organization": "Oakfield Grocers",
+      "dates": "09/2016 - 12/2019",
+      "bullets": 2
+    }
+  ],
+  "education": [
+    {
+      "title": "Diploma in Accounting",
+      "subtitle": "Northmoor College",
+      "dates": "2014 - 2016"
+    }
+  ],
+  "skills": [
+    "Excel",
+    "QuickBooks",
+    "Month-end reporting",
+    "Payroll"
+  ],
+  "certifications": 1,
+  "projects": [],
+  "achievements": 0
+}

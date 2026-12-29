@@ -1,0 +1,21 @@
+profile: maya
+
+=== JOB ===
+Application Developer - Copperlane Retail Tech
+
+Required skills:
+- Java
+- C
+- React Native
+- MongoDB
+- GitHub Actions
+
+You should also be comfortable taking part in code reviews.
+
+=== EXPECTED ===
+missing | required | Java | Java
+missing | required | C; C programming | C
+missing | required | React Native | React Native
+missing | required | MongoDB | MongoDB
+likely | required | GitHub Actions | GitHub Actions
+matched | required | Code review; Code reviews | code reviews

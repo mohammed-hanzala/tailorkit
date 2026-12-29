@@ -1,0 +1,40 @@
+{
+  "name": "Rosalind Achterberg",
+  "contacts": [
+    "27 Fennel Street, Marlow Bay, OR 97001",
+    "rosalind.achterberg@example.com",
+    "(503) 555-0139"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Registered Nurse, Emergency Department",
+      "organization": "Marlow Bay General Hospital",
+      "dates": "August 2019 – Present",
+      "bullets": 3
+    },
+    {
+      "role": "Staff Nurse",
+      "organization": "St. Alder Children's Clinic",
+      "dates": "June 2017 – July 2019",
+      "bullets": 2
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Science in Nursing",
+      "subtitle": "Cascade Valley University",
+      "dates": "May 2017"
+    }
+  ],
+  "skills": [
+    "Triage",
+    "IV therapy",
+    "Epic",
+    "Patient education",
+    "Wound care"
+  ],
+  "certifications": 3,
+  "projects": [],
+  "achievements": 0
+}

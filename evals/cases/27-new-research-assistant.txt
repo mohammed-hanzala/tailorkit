@@ -1,0 +1,17 @@
+profile: owen
+
+=== JOB ===
+Research Assistant (Fixed term, 12 months)
+Department of Transport Studies, Averley Demo University
+
+The successful candidate will hold a good first degree in economics, geography or a related subject. They will be able to clean and analyse survey data in R or Stata, and will write clearly. Previous experience of fieldwork is desirable but not essential. Familiarity with QGIS is an advantage.
+
+Applications close on 14 March.
+
+=== EXPECTED ===
+likely | required | Degree; First degree; Bachelor's degree; Degree in economics | first degree in economics, geography or a related subject
+missing | required | R; Stata; R or Stata | R or Stata
+ignore | any | Survey data; Data analysis; Data cleaning | clean and analyse survey data
+missing | required | Writing; Clear writing; Written communication; Write clearly; Communication | write clearly
+missing | preferred | Fieldwork | fieldwork
+missing | preferred | QGIS | QGIS

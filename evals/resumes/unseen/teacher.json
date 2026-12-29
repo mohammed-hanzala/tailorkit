@@ -1,0 +1,50 @@
+{
+  "name": "Gwendolyn Marsh",
+  "contacts": [
+    "g.marsh@example.com",
+    "01632 960 147",
+    "Hartwell"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Literacy Lead and Year 2 Teacher",
+      "organization": "Hartwell Primary School",
+      "dates": "September 2017 to present",
+      "bullets": 2
+    },
+    {
+      "role": "Class Teacher",
+      "organization": "Brookside Infant School",
+      "dates": "September 2013 to July 2017",
+      "bullets": 1
+    },
+    {
+      "role": "Reading Volunteer",
+      "organization": "Hartwell Library",
+      "dates": "2019 to present",
+      "bullets": 0
+    }
+  ],
+  "education": [
+    {
+      "title": "PGCE Primary Education",
+      "subtitle": "University of Westerby",
+      "dates": "2013"
+    },
+    {
+      "title": "BA (Hons) English Literature",
+      "subtitle": "University of Westerby",
+      "dates": "2012"
+    }
+  ],
+  "skills": [
+    "Phonics teaching",
+    "Curriculum planning",
+    "Safeguarding",
+    "Google Classroom"
+  ],
+  "projects": [],
+  "certifications": 0,
+  "achievements": 0
+}

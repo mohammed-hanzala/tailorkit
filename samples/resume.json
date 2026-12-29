@@ -1,0 +1,81 @@
+{
+  "name": "Maya Ellison Hart",
+  "contacts": [
+    { "text": "maya.hart@example.com", "url": "mailto:maya.hart@example.com" },
+    { "text": "+1 202 555 0143", "url": "tel:+12025550143" },
+    { "text": "GitHub: maya-hart-demo", "url": "https://example.com/github/maya-hart-demo" },
+    { "text": "LinkedIn: Maya Ellison Hart", "url": "https://example.com/linkedin/maya-hart-demo" }
+  ],
+  "summary": "Software Engineering student with experience in web development, cloud services, and data-driven products. Comfortable working in TypeScript, Go, and Python across the full stack. Strong grounding in algorithms, operating systems, networking, and relational databases. Enjoys improving test coverage and developer tooling, with an interest in building accessible and dependable software for small teams.",
+  "education": [
+    {
+      "title": "B.Sc. in Software Engineering",
+      "dates": "2022 – Present",
+      "subtitle": "Northfield Institute of Technology",
+      "score": "GPA: 3.7"
+    },
+    { "title": "Diploma – Lakeside College", "dates": "2022", "subtitle": "Percentage: 88.25%" },
+    { "title": "Secondary School – Elm Grove Academy", "dates": "2020", "subtitle": "Percentage: 91.50%" }
+  ],
+  "skills": [
+    { "category": "Languages", "skills": ["TypeScript", "Go", "Python", "SQL"] },
+    { "category": "Core Topics", "skills": ["Algorithms", "Operating Systems", "Networking"] },
+    { "category": "Web Development", "skills": ["Vue.js", "Svelte", "Fastify", "HTML", "CSS"] },
+    { "category": "Databases", "skills": ["PostgreSQL", "Redis", "SQLite"] },
+    { "category": "Cloud", "skills": ["Docker", "Terraform", "AWS Lambda"] },
+    { "category": "Developer Tools", "skills": ["Git", "GitLab", "Vim", "Insomnia"] },
+    { "category": "Practices", "skills": ["Unit Testing", "Code Review", "Continuous Integration"] }
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer Intern",
+      "organization": "Brightpath",
+      "dates": "3 Months",
+      "subtitle": "Brightpath Logistics Demo Company",
+      "bullets": [
+        { "id": "brightpath-1", "text": "Built internal endpoints for a delivery planning tool used by dispatchers to schedule and track daily routes." },
+        { "id": "brightpath-2", "text": "Reduced average report loading time by 35% by adding indexes and caching repeated queries." }
+      ]
+    },
+    {
+      "role": "Volunteer",
+      "organization": "Open Code Club",
+      "dates": "2023 – Present",
+      "subtitle": "Student group that runs weekly workshops on programming and open source."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Community Garden Planner",
+      "technologies": ["Vue.js", "PostgreSQL"],
+      "bullets": [
+        { "id": "garden-1", "text": "Developed a shared calendar for booking plots, assigning tasks, and recording harvests." },
+        { "id": "garden-2", "text": "Designed a relational schema and access rules for members, coordinators, and guests." }
+      ]
+    },
+    {
+      "name": "Trail Weather Alerts",
+      "technologies": ["Go", "Redis"],
+      "bullets": [
+        { "id": "trail-1", "text": "Created a service that checks public forecasts and notifies hikers about sudden changes." },
+        { "id": "trail-2", "text": "Added retries and rate limits so that short outages did not cause missed notifications." }
+      ]
+    },
+    {
+      "name": "Recipe Cost Calculator",
+      "technologies": ["Python", "SQLite"],
+      "bullets": [
+        { "id": "recipe-1", "text": "Wrote a command line tool that estimates the cost per serving from ingredient prices." }
+      ]
+    }
+  ],
+  "certifications": [
+    { "id": "cert-1", "text": "Cloud Foundations – Demo Learning Platform" },
+    { "id": "cert-2", "text": "Introduction to Databases – Demo Learning Platform" }
+  ],
+  "achievements": [
+    { "id": "achievement-1", "text": "2nd Place – Northfield Campus Hackathon 2024." },
+    { "id": "achievement-2", "text": "Finalist – Regional Student Coding Challenge." },
+    { "id": "achievement-3", "text": "Captain of the college chess team for two seasons." }
+  ]
+}

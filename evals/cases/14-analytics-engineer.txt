@@ -1,0 +1,14 @@
+profile: owen
+
+=== JOB ===
+Analytics Engineer, Kestrel Grove Energy
+
+You will own our data models. We are looking for someone with hands-on dbt experience and very good SQL. You have worked with a cloud data warehouse such as BigQuery, Snowflake or Redshift. You know how to orchestrate pipelines with Airflow. Git should be second nature. It would be great if you have used Terraform, though we can teach you.
+
+=== EXPECTED ===
+matched | required | dbt | dbt
+matched | required | SQL | very good SQL
+matched | required | BigQuery; Snowflake; Redshift; Cloud data warehouse; Data warehouse; BigQuery, Snowflake or Redshift | cloud data warehouse such as BigQuery, Snowflake or Redshift
+likely | required | Airflow; Pipeline orchestration | orchestrate pipelines with Airflow
+missing | required | Git | Git
+missing | preferred | Terraform | Terraform

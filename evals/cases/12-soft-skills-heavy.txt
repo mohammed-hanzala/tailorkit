@@ -1,0 +1,13 @@
+profile: maya
+
+=== JOB ===
+Graduate Developer - Wrenbury Council Digital Team
+
+We care more about how you work than which tools you know. You will need some experience of programming in any language and a willingness to learn. You must be able to explain technical ideas to people who are not technical. The post requires a full UK driving licence. Knowledge of Svelte would be an advantage.
+
+=== EXPECTED ===
+likely | required | Programming; Programming in any language; Programming experience; Software development | programming in any language
+ignore | any | Willingness to learn; Learning | willingness to learn
+missing | required | Communication; Explaining technical ideas; Technical communication; Communicating technical ideas; Explain technical ideas to non-technical people | explain technical ideas to people who are not technical
+missing | required | Driving licence; UK driving licence; Full UK driving licence; Driver's license | full UK driving licence
+matched | preferred | Svelte | Svelte

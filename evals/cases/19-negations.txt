@@ -1,0 +1,18 @@
+profile: owen
+
+=== JOB ===
+BI Developer - Stonechat Finance
+
+You don't need experience in finance, and we don't use Tableau.
+
+Essential:
+- Power BI
+- Data modelling
+- BigQuery
+
+We used to ask for R but no longer do.
+
+=== EXPECTED ===
+missing | required | Power BI | Power BI
+likely | required | Data modelling; Data modeling | Data modelling
+matched | required | BigQuery | BigQuery

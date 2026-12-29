@@ -1,0 +1,52 @@
+{
+  "name": "Yusuf Brandvold",
+  "contacts": [
+    "Oslo, Norway",
+    "yusuf.brandvold@example.com",
+    "github.com/ybrandvold-demo"
+  ],
+  "experience": [
+    {
+      "role": "Staff Engineer",
+      "organization": "Fjordline Payments",
+      "dates": "2023 – Present",
+      "bullets": 2
+    },
+    {
+      "role": "Senior Engineer",
+      "organization": "Fjordline Payments",
+      "dates": "2020 – 2023",
+      "bullets": 2
+    },
+    {
+      "role": "Software Engineer",
+      "organization": "Kestrel Maps",
+      "dates": "2016 – 2020",
+      "bullets": 1
+    }
+  ],
+  "projects": [
+    {
+      "name": "pgqueue-demo",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "M.Sc. Informatics",
+      "subtitle": "Nordhavn University",
+      "dates": "2016"
+    }
+  ],
+  "skills": [
+    "Go",
+    "PostgreSQL",
+    "Redis",
+    "Kafka",
+    "Kubernetes",
+    "gRPC"
+  ],
+  "certifications": 0,
+  "achievements": 0,
+  "hasSummary": false
+}

@@ -1,0 +1,24 @@
+profile: owen
+
+=== JOB ===
+Digital Marketing Executive - Hawthorn & Rye Bakery
+
+Do you love bread and spreadsheets? Read on.
+
+You'll need to have:
+- At least a year of running paid social campaigns
+- A good eye for design and basic Canva skills
+- Strong copywriting
+- Experience reporting on campaign results
+
+Not essential, but we'd be impressed by: Klaviyo, Tableau, a driving licence.
+
+=== EXPECTED ===
+missing | required | Paid social; Paid social campaigns; Running paid social campaigns; Social media marketing | running paid social campaigns
+missing | required | Canva | Canva
+ignore | any | Design; Eye for design | good eye for design
+missing | required | Copywriting | copywriting
+likely | required | Reporting; Campaign reporting; Reporting on campaign results | reporting on campaign results
+missing | preferred | Klaviyo | Klaviyo
+matched | preferred | Tableau | Tableau
+missing | preferred | Driving licence; Driving license | driving licence

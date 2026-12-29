@@ -1,0 +1,22 @@
+profile: owen
+
+=== JOB ===
+Junior FP&A Analyst | Brackenridge Foods plc
+
+Requirements
+* Part-qualified CIMA or ACCA
+* 1-2 years' experience in a finance or analytics team
+* Excellent Excel; Power BI preferred
+* Experience with budgeting and forecasting
+* SAP or Oracle NetSuite
+
+Please note that we are unable to sponsor visas.
+
+=== EXPECTED ===
+missing | required | CIMA; ACCA; CIMA or ACCA; Part-qualified CIMA or ACCA; Accounting qualification | CIMA or ACCA
+likely | required | Finance; Analytics; Finance or analytics; Finance or analytics experience; Data analysis; Finance experience | 1-2 years' experience in a finance or analytics team
+matched | required | Excel | Excel
+missing | preferred | Power BI | Power BI
+missing | required | Budgeting | budgeting
+missing | required | Forecasting | forecasting
+missing | required | SAP; NetSuite; Oracle NetSuite; SAP or Oracle NetSuite | SAP or Oracle NetSuite

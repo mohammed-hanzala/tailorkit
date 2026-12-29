@@ -1,0 +1,21 @@
+profile: owen
+
+=== JOB ===
+Assistant Store Manager
+Dunlin Garden Centres
+
+You will help run a busy shop, open and close the building, and plan staff rotas.
+
+You must have:
+- Experience working in retail
+- Experience training new team members
+- A personal licence to sell alcohol
+
+Ideally you also speak Spanish and hold a first aid certificate.
+
+=== EXPECTED ===
+likely | required | Retail; Retail experience; Working in retail | Experience working in retail
+likely | required | Training; Training new team members; Training staff; Staff training; Training team members | training new team members
+missing | required | Personal licence; Personal licence to sell alcohol; Alcohol licence | personal licence to sell alcohol
+matched | preferred | Spanish | Spanish
+missing | preferred | First aid; First aid certificate; First aid certification | first aid certificate

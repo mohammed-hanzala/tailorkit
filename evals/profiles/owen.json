@@ -1,0 +1,44 @@
+{
+  "name": "Owen Tadley Marsh",
+  "contacts": [{ "text": "owen.marsh@example.com", "url": "mailto:owen.marsh@example.com" }],
+  "summary": "Data analyst with a retail background who turns messy sales data into clear weekly reports.",
+  "education": [
+    { "title": "B.A. in Economics", "dates": "2018 – 2021", "subtitle": "Westmere Demo University" }
+  ],
+  "skills": [
+    { "category": "Analysis", "skills": ["SQL", "Python", "pandas", "Statistics", "A/B Testing"] },
+    { "category": "Tools", "skills": ["Tableau", "Excel", "BigQuery", "dbt"] },
+    { "category": "Languages", "skills": ["Spanish"] }
+  ],
+  "experience": [
+    {
+      "role": "Junior Data Analyst",
+      "organization": "Pinecroft Home Demo Store",
+      "dates": "2022 – Present",
+      "bullets": [
+        { "id": "pinecroft-1", "text": "Built weekly sales dashboards used by 14 store managers." },
+        { "id": "pinecroft-2", "text": "Scheduled the nightly data load with Airflow and fixed failed runs." },
+        { "id": "pinecroft-3", "text": "Presented monthly findings to the regional leadership team." }
+      ]
+    },
+    {
+      "role": "Sales Assistant",
+      "organization": "Pinecroft Home Demo Store",
+      "dates": "2021 – 2022",
+      "bullets": [
+        { "id": "sales-1", "text": "Helped customers on the shop floor and trained three new starters." }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bike Share Demand Forecast",
+      "technologies": ["Python", "scikit-learn"],
+      "bullets": [
+        { "id": "bikes-1", "text": "Predicted daily rentals from weather and calendar data." }
+      ]
+    }
+  ],
+  "certifications": [],
+  "achievements": []
+}

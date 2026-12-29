@@ -1,0 +1,18 @@
+profile: maya
+
+=== JOB ===
+Junior Web Developer - Bramble & Finch
+
+About us: Bramble & Finch runs booking software for 900 campsites. Our platform team maintains a large Java and Kafka system, but you won't work on it and don't need to know either.
+
+About you:
+- You can build interfaces with Vue.js
+- You know your way around Git
+- You have used GraphQL in at least one project
+
+No degree required.
+
+=== EXPECTED ===
+matched | required | Vue.js | Vue.js
+matched | required | Git | Git
+missing | required | GraphQL | GraphQL

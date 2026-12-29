@@ -1,0 +1,16 @@
+Backend Engineer (Junior)
+Larkspur Freight Software (fictional company)
+
+We build planning tools for small delivery companies. You will work in a team of five and react quickly to customer feedback.
+
+What we need:
+- 1+ years building services in Go or Python
+- Solid PostgreSQL skills
+- Experience with Docker and Kubernetes
+- Comfortable with JavaScript for small front-end changes
+- Clear written communication
+
+Nice to have:
+- Experience with Kafka
+- Terraform
+- Node.js

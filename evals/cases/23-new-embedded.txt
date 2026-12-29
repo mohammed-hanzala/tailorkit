@@ -1,0 +1,28 @@
+profile: maya
+
+=== JOB ===
+Embedded Software Engineer
+Coldharbour Instruments builds sensors for weather stations.
+
+Skills & Experience
+• Embedded C and a working knowledge of FreeRTOS
+• Comfortable reading schematics and using an oscilloscope
+• I2C, SPI and UART
+• Git, and a habit of writing small commits
+• Python for test scripts
+
+Desirable: Zephyr, Rust, experience of EMC testing.
+
+=== EXPECTED ===
+missing | required | C; Embedded C | Embedded C
+missing | required | FreeRTOS | FreeRTOS
+missing | required | Schematics; Reading schematics | reading schematics
+missing | required | Oscilloscope; Using an oscilloscope | oscilloscope
+missing | required | I2C | I2C
+missing | required | SPI | SPI
+missing | required | UART | UART
+matched | required | Git | Git
+matched | required | Python | Python for test scripts
+missing | preferred | Zephyr | Zephyr
+missing | preferred | Rust | Rust
+missing | preferred | EMC testing | EMC testing

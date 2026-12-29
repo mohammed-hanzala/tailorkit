@@ -1,0 +1,9 @@
+profile: owen
+
+=== JOB ===
+Reporting analyst wanted for a three month contract at Yarrowby Foods. Needs Excel, Power Query and SQL.
+
+=== EXPECTED ===
+matched | required | Excel | Excel
+missing | required | Power Query | Power Query
+matched | required | SQL | SQL

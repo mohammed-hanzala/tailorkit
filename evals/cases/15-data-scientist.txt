@@ -1,0 +1,25 @@
+profile: owen
+
+=== JOB ===
+Data Scientist (Junior) - Umberwick Games
+
+Key skills:
+- Python, including pandas and NumPy
+- Machine learning fundamentals
+- Statistics
+- Experiment design and A/B testing
+
+Preferred:
+- PyTorch or TensorFlow
+- Spark
+
+=== EXPECTED ===
+matched | required | Python | Python
+matched | required | pandas | pandas
+missing | required | NumPy | NumPy
+likely | required | Machine learning; Machine learning fundamentals | Machine learning fundamentals
+matched | required | Statistics | Statistics
+likely | required | Experiment design; Experimental design | Experiment design
+matched | required | A/B testing | A/B testing
+missing | preferred | PyTorch; TensorFlow; PyTorch or TensorFlow | PyTorch or TensorFlow
+missing | preferred | Spark; Apache Spark | Spark

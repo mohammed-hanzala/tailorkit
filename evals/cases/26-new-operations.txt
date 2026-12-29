@@ -1,0 +1,23 @@
+profile: owen
+
+=== JOB ===
+Operations Coordinator, Tidewell Kitchens
+
+What you'll bring:
+1. Confident Excel user (lookups, pivot tables)
+2. Experience scheduling staff or deliveries
+3. Conversational Spanish or Portuguese
+4. Comfortable on the phone with suppliers
+
+It's a bonus if you've used Monday.com or Asana.
+
+Benefits: free lunch, Excel training, cycle scheme.
+
+=== EXPECTED ===
+matched | required | Excel | Confident Excel user
+ignore | any | Pivot tables | pivot tables
+ignore | any | Lookups | lookups
+missing | required | Scheduling; Scheduling staff or deliveries; Scheduling staff; Scheduling deliveries | scheduling staff or deliveries
+matched | required | Spanish; Portuguese; Spanish or Portuguese | Spanish or Portuguese
+missing | required | Supplier communication; Phone communication; Dealing with suppliers; Comfortable on the phone with suppliers; Phone manner | on the phone with suppliers
+missing | preferred | Monday.com; Asana; Monday.com or Asana | Monday.com or Asana

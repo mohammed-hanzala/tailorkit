@@ -1,0 +1,14 @@
+profile: maya
+
+=== JOB ===
+Rosemullion Archive is digitising 200 years of ships' logs, and we are hiring a developer to help.
+
+Most of the work is in Python. Candidates should have used it for something larger than a script. The catalogue lives in PostgreSQL and is searched through Solr; knowing the first is essential and knowing the second is a bonus. Our front end was rebuilt last year in Svelte, so some familiarity there would help too.
+
+We are a small charity. The hours are flexible and the biscuits are good.
+
+=== EXPECTED ===
+matched | required | Python | Python
+matched | required | PostgreSQL | PostgreSQL
+missing | preferred | Solr; Apache Solr | Solr
+matched | any | Svelte | Svelte

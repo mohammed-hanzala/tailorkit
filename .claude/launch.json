@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "tailorkit", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev"], "port": 3000 },
+    { "name": "tailorkit-test", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "set LOCAL_DATABASE_FOLDER=.data/browser-test&& pnpm exec next dev --hostname localhost -p 3055"], "port": 3055 }
+  ]
+}

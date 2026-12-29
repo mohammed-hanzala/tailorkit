@@ -1,0 +1,42 @@
+{
+  "name": "Amara Lindqvist",
+  "contacts": [
+    "+46 70 555 01 23",
+    "amara.lindqvist@example.com",
+    "Gothenburg, Sweden"
+  ],
+  "experience": [
+    {
+      "role": "Head Chef",
+      "organization": "The Copper Ladle",
+      "dates": "2018 – now",
+      "bullets": 2
+    },
+    {
+      "role": "Sous Chef",
+      "organization": "Harbour Kitchen",
+      "dates": "2014 – 2018",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "Culinary Diploma",
+      "subtitle": "Solvik Food College",
+      "dates": "2012 – 2014"
+    }
+  ],
+  "skills": [
+    "Swedish (native)",
+    "English (fluent)",
+    "French (basic)",
+    "Menu planning",
+    "Stock control",
+    "Team leadership",
+    "Food safety"
+  ],
+  "projects": [],
+  "certifications": 0,
+  "achievements": 0,
+  "hasSummary": false
+}

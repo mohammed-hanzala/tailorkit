@@ -1,0 +1,33 @@
+profile: maya
+
+=== JOB ===
+Hiring: Software Developer Trainee (2025/2026 batch)
+Company: Indravati Demo Technologies
+Location: Pune (Work from office)
+CTC: 4.5 LPA
+
+Eligibility Criteria:
+B.E / B.Tech in CS, IT or ECE with 60% throughout
+No active backlogs
+
+Skills Required:
+Good understanding of Data Structures and Algorithms
+Any one programming language - Java / Python / C++
+Basics of DBMS, SQL and OOPs concepts
+HTML, CSS, JavaScript
+Good analytical and logical thinking
+
+Selection process: online test, technical interview, HR round.
+
+=== EXPECTED ===
+likely | required | Degree; Bachelor's degree; B.E / B.Tech; B.Tech; Engineering degree | B.E / B.Tech in CS, IT or ECE
+ignore | any | 60% throughout; Backlogs; No active backlogs | No active backlogs
+likely | required | DSA; Data Structures and Algorithms; Data structures | Data Structures and Algorithms
+matched | required | Java; Python; C++; Java or Python or C++; Programming | Java / Python / C++
+ignore | any | DBMS; Relational databases | DBMS
+matched | required | SQL | SQL
+missing | required | OOP; OOPs; OOPs concepts | OOPs concepts
+matched | required | HTML | HTML
+matched | required | CSS | CSS
+likely | required | JavaScript | JavaScript
+missing | required | Analytical thinking; Logical thinking; Analytical and logical thinking; Problem solving | analytical and logical thinking

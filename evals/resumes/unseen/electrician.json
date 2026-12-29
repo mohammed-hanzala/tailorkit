@@ -1,0 +1,42 @@
+{
+  "name": "Bastian Oyelaran",
+  "contacts": [
+    "07700 900 142",
+    "bastian.oyelaran@example.com"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "Electrician",
+      "organization": "Ohmwell Electrical Services",
+      "dates": "Feb 2018 - Present",
+      "bullets": 3
+    },
+    {
+      "role": "Apprentice Electrician",
+      "organization": "Tarrant Construction",
+      "dates": "Sept 2014 - Jan 2018",
+      "bullets": 2
+    }
+  ],
+  "education": [
+    {
+      "title": "Level 3 NVQ Diploma in Electrical Installation",
+      "subtitle": "Weirbridge College",
+      "dates": "2017"
+    },
+    {
+      "title": "18th Edition Wiring Regulations",
+      "subtitle": null,
+      "dates": "2019"
+    }
+  ],
+  "skills": [
+    "Fault finding",
+    "Testing and inspection",
+    "Customer service"
+  ],
+  "projects": [],
+  "certifications": 0,
+  "achievements": 0
+}

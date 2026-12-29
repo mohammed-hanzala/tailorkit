@@ -1,0 +1,47 @@
+{
+  "name": "Marco Dellarosa",
+  "contacts": [
+    "marco.d@example.com",
+    "https://marco-dellarosa.example.com"
+  ],
+  "hasSummary": true,
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "organization": "Tidewater Labs",
+      "dates": "April 2020 - Present",
+      "bullets": 2
+    },
+    {
+      "role": "Systems Administrator",
+      "organization": "Corvid Hosting",
+      "dates": "2017 - 2020",
+      "bullets": 1
+    }
+  ],
+  "education": [
+    {
+      "title": "MSc Distributed Systems",
+      "subtitle": "Lakemont University",
+      "dates": "2017"
+    },
+    {
+      "title": "BSc Mathematics",
+      "subtitle": "Lakemont University",
+      "dates": "2015"
+    }
+  ],
+  "skills": [
+    "AWS",
+    "Terraform",
+    "Kubernetes",
+    "Docker",
+    "Prometheus",
+    "Grafana",
+    "Go",
+    "Bash"
+  ],
+  "projects": [],
+  "certifications": 0,
+  "achievements": 0
+}

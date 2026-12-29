@@ -1,0 +1,24 @@
+profile: maya
+
+=== JOB ===
+SOFTWARE ENGINEER INTERN (SUMMER)   |   Mossgate Robotics   |  Apply now!  Share  Save
+
+Job type: Internship · Hybrid
+
+WHAT WE’RE LOOKING FOR
+•  Currently studying towards a degree in Computer Science, Software Engineering or similar
+•  “Good grasp of algorithms” – we do ask about them!
+•  Some   exposure to C++
+•  Comfortable with version control (Git)
+
+EXTRA CREDIT
+•  ROS
+
+Show more  ·  Report this job  ·  128 people clicked apply
+
+=== EXPECTED ===
+likely | required | Degree; Computer Science degree; Studying towards a degree; Software Engineering degree; Computer Science; Software Engineering; Degree in Computer Science, Software Engineering or similar | Currently studying towards a degree in Computer Science, Software Engineering or similar
+matched | required | Algorithms | Good grasp of algorithms
+missing | required | C++ | exposure to C++
+matched | required | Git; Version control | version control (Git)
+missing | preferred | ROS; Robot Operating System | ROS

@@ -1,0 +1,29 @@
+profile: maya
+
+=== JOB ===
+Position: Associate Software Engineer
+Reports to: Engineering Manager
+Grade: 4
+
+Knowledge, Skills and Abilities
+Demonstrated proficiency in one or more of the following: Python, Ruby, Perl
+Working knowledge of relational databases and SQL
+Understanding of operating systems concepts
+Ability to prioritise competing deadlines
+Experience with Ab Initio is highly desirable
+
+Education
+Bachelor's degree in a technical discipline, or equivalent experience
+
+Physical demands
+Must be able to sit for long periods.
+
+=== EXPECTED ===
+matched | required | Python; Ruby; Perl; Python or Ruby or Perl | Python, Ruby, Perl
+likely | required | Relational databases | relational databases
+matched | required | SQL | SQL
+matched | required | Operating systems; Operating systems concepts | operating systems concepts
+missing | required | Prioritisation; Time management; Prioritise competing deadlines; Prioritising deadlines | prioritise competing deadlines
+missing | preferred | Ab Initio | Ab Initio
+likely | required | Bachelor's degree; Degree | Bachelor's degree in a technical discipline
+ignore | any | Sitting; Sit for long periods | sit for long periods

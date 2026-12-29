@@ -1,0 +1,25 @@
+profile: maya
+
+=== JOB ===
+Software Engineer II
+Harrow & Pike Insurance Systems
+
+Minimum qualifications
+- Bachelor's degree in Computer Science or a related field
+- 5+ years of software development experience
+- 3+ years of experience with Python
+- Experience with SQL
+
+Preferred qualifications
+- Experience with Snowflake
+- Master's degree
+
+Harrow & Pike is an equal opportunity employer.
+
+=== EXPECTED ===
+likely | required | Bachelor's degree; Degree; Computer Science degree; Bachelor's degree in Computer Science; Bachelor's degree in Computer Science or a related field | Bachelor's degree in Computer Science or a related field
+likely | required | Software development; Software development experience; Software engineering | 5+ years of software development experience
+likely | required | Python | 3+ years of experience with Python
+matched | required | SQL | Experience with SQL
+missing | preferred | Snowflake | Snowflake
+missing | preferred | Master's degree | Master's degree

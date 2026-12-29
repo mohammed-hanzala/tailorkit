@@ -1,0 +1,19 @@
+node_modules/
+.env*
+!.env.example
+
+# Generated files
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.data/
+output/
+*.log
+*.aux
+*.out
+
+# Real resumes and design references: never commit personal data
+/private/
+/*.tex
+/*.pdf
+/*.docx
