@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import { after } from "next/server";
 import type { ReactNode } from "react";
@@ -13,6 +14,9 @@ import "./styles/account.css";
 import "./styles/applications.css";
 import "./styles/profile.css";
 
+/** Downloaded when the app is built and served by the app itself, so visitors never contact Google. */
+const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter" });
+
 export const metadata: Metadata = {
   title: { default: "TailorKit", template: "%s – TailorKit" },
   description: "Tailor your resume to a job without inventing facts.",
@@ -23,7 +27,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const hasAccount = session && !session.guestUntil;
   after(cleanUpGuests);
   return (
-    <html lang="en">
+    <html lang="en" className={inter.variable}>
       <body>
         <a href="#content" className="skip-link">Skip to content</a>
         <header className="site-header">

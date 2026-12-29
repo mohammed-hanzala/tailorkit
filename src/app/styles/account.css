@@ -44,16 +44,16 @@
   content: "";
 }
 
-/* What TailorKit does, on ink with a measuring tape along the top */
+/* What TailorKit does, on a dark panel with a measuring tape along the top */
 .pitch {
   padding: 3.75rem 3rem 3rem;
   border-radius: 1rem;
   background:
-    repeating-linear-gradient(90deg, transparent 0 calc(3rem - 1px), var(--ink) 0 3rem) 0 0 / 100% 0.75rem no-repeat,
-    repeating-linear-gradient(90deg, transparent 0 calc(0.6rem - 1px), var(--ink) 0 0.6rem) 0 0 / 100% 0.375rem no-repeat,
-    linear-gradient(var(--tape) 0 0) 0 0 / 100% 1.25rem no-repeat,
-    var(--ink);
-  color: #d5daea;
+    repeating-linear-gradient(90deg, transparent 0 calc(3rem - 1px), #71717a 0 3rem) 0 0 / 100% 0.75rem no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 calc(0.6rem - 1px), #71717a 0 0.6rem) 0 0 / 100% 0.375rem no-repeat,
+    linear-gradient(#27272a 0 0) 0 0 / 100% 1.25rem no-repeat,
+    var(--primary);
+  color: #d4d4d8;
 }
 
 .pitch h2 {

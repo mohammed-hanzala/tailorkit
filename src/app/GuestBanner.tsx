@@ -13,8 +13,8 @@ export function GuestBanner({ until }: { until: Date }) {
   return (
     <aside className="guest-banner" aria-label="Guest session">
       <p>
-        <strong>You’re a guest.</strong> Your work is deleted {timeLeft(until)}.{" "}
-        <Link href="/signup">Create an account</Link> to keep it.
+        <strong>Guest session.</strong> Your work is deleted {timeLeft(until)}.{" "}
+        <Link href="/signup">Create an account to keep it</Link>
       </p>
     </aside>
   );
